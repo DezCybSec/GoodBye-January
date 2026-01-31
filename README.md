@@ -23,6 +23,6 @@ So we got :
 - Pong ; Snake Game
 - Reflex_Game-1.0
 
-**THANKS SO YOU NEXT MONTH**
+**THANKS, SO SEE YOU NEXT MONTH**
 
   
